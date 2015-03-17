@@ -4,9 +4,7 @@ This is a faithful port of the original Linux Doom source code released by iD So
 
 ***
 
-`
 <div style="text-align:center"><iframe width="968" height="545" src="//www.youtube.com/embed/videoseries?list=PL3y63jnDbX2-z6KNqK7_q49yN7Kzov1J3" frameborder="0" allowfullscreen></iframe></div>
-`
 
 ***
 
