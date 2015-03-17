@@ -1,6 +1,6 @@
 # Introduction #
 
-With a simple toolkit (which you can download from this project site: [DOWNLOAD TOOLKIT](https://github.com/jnmartin84/64doom/blob/master/64DOOM_BUILDER.zip)) you can build your own 64Doom ROM that includes any of the supported game versions.
+With a simple toolkit (which you can download from this project site: [DOWNLOAD TOOLKIT](https://github.com/jnmartin84/64doom/blob/master/64DOOM_BUILDER.zip?raw=true)) you can build your own 64Doom ROM that includes any of the supported game versions.
 
 
 # Details #
