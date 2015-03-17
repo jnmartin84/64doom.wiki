@@ -2,4 +2,4 @@ The Nintendo 64 was the only console of its time left out of receiving a faithfu
 
 This is a faithful port of the original Linux Doom source code released by iD Software in the late 1990s. It uses libdragon (http://www.dragonminded.com/n64dev/libdragon/) for N64-specific input and output functionality and is built with GCC.
 
-How-to-build-your-own-64Doom-ROM
+|How-to-build-your-own-64Doom-ROM|
