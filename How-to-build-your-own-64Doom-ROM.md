@@ -19,7 +19,7 @@ into.
 
 
 The supported game types (and their associated,
-required WAD filenames) are as follows:
+required WAD filenames -- note that these are CASE-SENSITIVE) are as follows:
 --------------------------------------------------
 Doom Shareware  -- DOOM1.WAD
 Doom Registered -- DOOM.WAD
