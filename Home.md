@@ -4,9 +4,9 @@ This is a faithful port of the original Linux Doom source code released by iD So
 
 ***
 
-64Doom video playlist on YouTube:
+64Doom review on YouTube:
 
-[![64DOOM VIDEO PLAYLIST](http://img.youtube.com/vi/tvyooQJj8Mk/0.jpg)](https://www.youtube.com/embed/videoseries?list=PL3y63jnDbX2-z6KNqK7_q49yN7Kzov1J3)
+[![64DOOM VIDEO PLAYLIST](http://img.youtube.com/vi/tvyooQJj8Mk/0.jpg)](https://youtu.be/6EPKKaZ3Z0A)
 
 ***
 
